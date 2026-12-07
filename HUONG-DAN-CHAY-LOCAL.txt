@@ -1,0 +1,6 @@
+START-LOCAL.bat
+================
+Double-click START-LOCAL.bat inside the project folder.
+URL: http://localhost:3000/
+Requires: Node.js LTS
+TikTok LIVE connection may require separate credentials and active livestream.
