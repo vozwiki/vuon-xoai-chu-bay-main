@@ -4,11 +4,11 @@ Vườn Xoài Chú Bảy — Chạy Chó Mực là một tựa game tương tác
 
 ## Điểm nổi bật của trò chơi
 
-• Hóa thân trực tiếp cho khán giả: Hỗ trợ từ 30 đến 60 người xem xuất hiện cùng lúc trên màn hình dưới dạng nhân vật chibi kèm tên riêng và bong bóng thoại hiển thị bình luận.
-• Lối chơi tuổi thơ gần gũi: Người xem có thể gõ các lệnh đơn giản như ném (ném dép tổ ong rung xoài), gạt (gạt giò cướp xoài của nhau), chạy (mang xoài về giỏ an toàn) hoặc la để gọi Chú Bảy và Chó Mực ra rượt đuổi cả sân.
-• Hệ thống quà tặng tạo đột biến: Các món quà trên TikTok như Hoa Hồng, Trà Sữa, Đèn Lồng hay Rồng sẽ kích hoạt loạt hiệu ứng kịch tính như trang bị Nón Lá VIP, thả Chó Mực mắt lửa rượt Top 1, tạo mưa xoài hoàng kim hoặc hóa thân thành "Đại Gia Mua Đứt Vườn" cưỡi xe đạp điện Neon.
-• Tích hợp AI và tối ưu livestream: Tích hợp sẵn giọng đọc AI tiếng Việt tự nhiên để tăng độ hài hước và dễ dàng nhúng vào OBS hoặc TikTok LIVE Studio thông qua Browser Source.
-• Dễ dàng tự vận hành: Hỗ trợ chạy trực tiếp trên máy tính cá nhân hoặc triển khai nhanh lên Ubuntu VPS chỉ với một lệnh thông qua Docker Compose.
+- Hóa thân trực tiếp cho khán giả: Hỗ trợ từ 30 đến 60 người xem xuất hiện cùng lúc trên màn hình dưới dạng nhân vật chibi kèm tên riêng và bong bóng thoại hiển thị bình luận.
+- Lối chơi tuổi thơ gần gũi: Người xem có thể gõ các lệnh đơn giản như ném (ném dép tổ ong rung xoài), gạt (gạt giò cướp xoài của nhau), chạy (mang xoài về giỏ an toàn) hoặc la để gọi Chú Bảy và Chó Mực ra rượt đuổi cả sân.
+- Hệ thống quà tặng tạo đột biến: Các món quà trên TikTok như Hoa Hồng, Trà Sữa, Đèn Lồng hay Rồng sẽ kích hoạt loạt hiệu ứng kịch tính như trang bị Nón Lá VIP, thả Chó Mực mắt lửa rượt Top 1, tạo mưa xoài hoàng kim hoặc hóa thân thành "Đại Gia Mua Đứt Vườn" cưỡi xe đạp điện Neon.
+- Tích hợp AI và tối ưu livestream: Tích hợp sẵn giọng đọc AI tiếng Việt tự nhiên để tăng độ hài hước và dễ dàng nhúng vào OBS hoặc TikTok LIVE Studio thông qua Browser Source.
+- Dễ dàng tự vận hành: Hỗ trợ chạy trực tiếp trên máy tính cá nhân hoặc triển khai nhanh lên Ubuntu VPS chỉ với một lệnh thông qua Docker Compose.
 Đây là một trong những dự án thuộc chuyên mục game-livestream tiêu biểu trên VozWiki, giúp các nhà sáng tạo nội dung tăng mạnh tỷ lệ giữ chân người xem và khuyến khích tương tác tự nhiên trên sóng trực tiếp.
 ## Cách chơi trên Live
 - **Comment bất kỳ**: Nhân vật chibi mang tên người xem nhảy vào vườn và hiện bong bóng thoại trên đầu.
